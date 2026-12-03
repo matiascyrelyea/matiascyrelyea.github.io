@@ -16,7 +16,9 @@ profile:
 
 <p> This website serves the dual purpose of presenting both expository and original work pertaining to areas that I am interested in (under <a href = "https://matiascyrelyea.github.io/articles/">Articles</a>), as well as acting as a semi-serious pseudo-blog (under <a href = "https://matiascyrelyea.github.io/memoirs/">Memoirs</a>) that documents some of my mathematical experiences, opinions, and sometimes existential pieces that make no sense. </p>
 
-<p> Currently I am interested in algebraic number theory, algebraic geometry, algebraic topology, Lie theory, and group theory. I am also interested in thinking critically about the impact that artificial intelligence has on mathematical research and the general mathematics community; read the <a href = "https://leidendeclaration.ai/">Leiden Declaration</a>. Thank you for visiting this site. </p>
+<p> Currently I am interested in algebraic number theory, algebraic geometry, algebraic topology, Lie theory, and group theory. I am also interested in thinking critically about the impact that artificial intelligence has on mathematical research and the general mathematics community; read the <a href = "https://leidendeclaration.ai/">Leiden Declaration</a>. </p>
+
+<p> In a world increasingly influenced by AI, humanity will lose its agency gradually without warning. I strive to keep my humanity alive through <a href="https://www.instagram.com/matiasviolin?bqrl=NHlseHFiYnh2eWU3&utm_source=qr">the violin</a>.
 
 <p> I wrote a <a href="https://matiascyrelyea.github.io/2026/mathreus/">math REU application guide</a> for the 2026 cycle from a first year perspective, check it out. </p>
 
