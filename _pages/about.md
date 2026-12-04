@@ -18,7 +18,7 @@ profile:
 
 <p> Currently I am interested in algebraic number theory, algebraic geometry, algebraic topology, Lie theory, and group theory. I am also interested in thinking critically about the impact that artificial intelligence has on mathematical research and the general mathematics community; read the <a href = "https://leidendeclaration.ai/">Leiden Declaration</a>. </p>
 
-<p> In a world increasingly influenced by AI, humanity will lose its agency gradually without warning. I strive to keep my humanity alive through <a href="https://www.instagram.com/matiasviolin?bqrl=NHlseHFiYnh2eWU3&utm_source=qr">the violin</a>.
+<p> In a world increasingly influenced by AI, human agency has become paramount. I strive to keep my humanity alive through <a href="https://www.instagram.com/matiasviolin?bqrl=NHlseHFiYnh2eWU3&utm_source=qr">the violin</a>.
 
 <p> I wrote a <a href="https://matiascyrelyea.github.io/2026/mathreus/">math REU application guide</a> for the 2026 cycle from a first year perspective, check it out. </p>
 
