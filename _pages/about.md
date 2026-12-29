@@ -5,7 +5,7 @@ permalink: /
 latest_posts: false
 profile:
   align: right
-  image: pfp_medoingmath.jpg
+  image: pfp_snow.jpg
   image_circular: false
   address: <a href="https://matiascyrelyea.github.io/assets/pdf/cv.pdf">Curriculum Vitae (CV)</a> (last updated 16 December, 2026) 
 ---
